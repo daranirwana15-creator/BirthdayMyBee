@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <meta name="description" content="" />
+        <meta name="author" content="" />
+        <title>BirthdayMyBee</title>
+        <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+        <!-- Font Awesome icons (free version)-->
+        <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
+        <!-- Google fonts-->
+        <link href="https://fonts.googleapis.com/css?family=Varela+Round" rel="stylesheet" />
+        <link href="https://fonts.googleapis.com/css?family=Nunito:200,200i,300,300i,400,400i,600,600i,700,700i,800,800i,900,900i" rel="stylesheet" />
+        <!-- Core theme CSS (includes Bootstrap)-->
+        <link href="css/styles.css" rel="stylesheet" />
+    </head>
+    <body id="page-top">
+        <!-- Navigation-->
+        <nav class="navbar navbar-expand-lg navbar-light fixed-top" id="mainNav">
+            <div class="container px-4 px-lg-5">
+                <a class="navbar-brand" href="#page-top">Dika Birthday</a>
+                <button class="navbar-toggler navbar-toggler-right" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                    Menu
+                    <i class="fas fa-bars"></i>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarResponsive">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="#about">Letter</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#projects">Galery Foto</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#signup">Wishes for You</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <!-- Masthead-->
+<header class="masthead" style="
+    background-image: url('assets/img/myboyie.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    position: relative;
+">
+    <!-- Overlay warna cream -->
+    <div style="
+        position: absolute;
+        inset: 0;
+        background-color: rgba(245, 222, 179, 0.7);
+    "></div>
+
+    <div class="container h-100 d-flex flex-column align-items-center justify-content-center text-center" 
+         style="position: relative; z-index: 2; color: #3e2723;">
+        
+        <p class="lead mt-3 mb-5" style="
+            max-width: 700px; 
+            font-size: 1.25rem; 
+            color: #5d4037;
+            background-color: rgba(255, 248, 220, 0.8); 
+            padding: 1rem 1.5rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        ">
+            “Happy 21!, sayang. Semoga setiap langkahmu dipenuhi kebahagiaan. 
+            Terima kasih sudah menjadi sosok yang membuat hariku lebih indah. 
+            Semoga semua mimpimu tercapai.”
+        </p>
+
+        <a href="#about" class="btn btn-lg rounded-pill px-4 shadow" 
+           style="background-color: #8d6e63; color: #fff; border: none;">
+            💖 Lanjut Yuk
+        </a>
+    </div>
+</header>
+
+        
+        <!-- About -->
+<!-- About -->
+<section class="about-section text-center" id="about"
+    style="
+        background-image: url('assets/img/postcard.jpg');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        padding: 6rem 0;
+        position: relative;
+        color: #000;
+    ">
+    <div class="container px-4 px-lg-5">
+
+        <!-- Teks di atas foto -->
+        <h3 style="
+            font-family: 'Georgia', serif;
+            font-weight: bold;
+            font-size: 1.5rem;
+            color: #fff;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+        ">
+            Adika 04/11/2004
+        </h3>
+
+        <!-- Foto di tengah -->
+        <div id="photoContainer" style="
+            position: relative;
+            width: 220px;
+            margin: 0 auto; /* Tengah */
+            margin-top: 20px;
+            cursor: pointer;
+        ">
+            <img src="assets/img/dika2.jpeg" 
+                alt="Foto Bersama"
+                style="
+                    width: 100%;
+                    border: 4px solid #fff;
+                    border-radius: 10px;
+                    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+                    transition: transform 0.3s ease;
+                ">
+            <div style="
+                position: absolute;
+                bottom: -35px;
+                left: 50%;
+                transform: translateX(-50%);
+                background: rgba(0,0,0,0.6);
+                color: #fff;
+                padding: 6px 14px;
+                border-radius: 8px;
+                font-size: 0.9rem;
+            ">
+                💌 Tap to Open
+            </div>
+        </div>
+
+        <!-- Surat (disembunyikan dulu) -->
+        <div id="letterBox" 
+            style="
+                display: none;
+                margin-top: 8rem;
+                background-color: rgba(255,255,255,0.95);
+                border-radius: 12px;
+                box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+                padding: 2rem;
+                max-width: 500px;
+                margin-left: auto;
+                margin-right: auto;
+                text-align: left;
+                font-family: 'Times New Roman', serif;
+                line-height: 1.6;
+                color: #333;
+            ">
+            <h4 class="fw-bold text-center mb-3">💌 Surat untuk Kamu</h4>
+            <p>
+                Dear Dika, 💕  
+
+            
+                Happy birthday!
+                Hari ini adalah hari spesial yang selalu ku syukuri, karena di tanggal inilah seseorang sebaik kamu lahir ke dunia. Terima kasih sudah menjadi sosok yang hangat, baik, dan penuh perhatian. Aku merasa beruntung bisa mengenalmu dan berbagi cerita bersamamu.
+
+
+                Semoga di umur yang baru ini, kamu semakin dekat dengan mimpi-mimpimu. Jangan pernah ragu melangkah, karena kamu lebih kuat dan lebih hebat dari yang kamu bayangkan. Aku berharap dunia memperlakukanmu dengan baik, menghadiahkanmu kebahagiaan, ketenangan, dan kesempatan yang indah.
+
+
+                Terima kasih karena selalu membuatku tersenyum dengan hal-hal sederhana. Terima kasih untuk semua waktu, energi, dan perhatian yang kamu berikan dengan tulus. Kamu berharga, lebih dari yang kamu tahu.
+
+
+                Aku berharap perjalananmu ke depan penuh dengan cinta, teman baik, dan pengalaman baru yang membawa kebahagiaan. Tetaplah jadi dirimu—seseorang yang hangat, tulus, dan menyenangkan untuk ada di dekatku.
+
+
+                Selamat bertambah usia.
+                May your days be brighter, your heart be lighter, and your dreams come closer.
+                
+
+                With love, 🌸
+
+                Wana
+            </p>
+        </div>
+
+    </div>
+
+    <script>
+        const photo = document.getElementById('photoContainer');
+        const letter = document.getElementById('letterBox');
+
+        photo.addEventListener('click', () => {
+            if (letter.style.display === 'none') {
+                letter.style.display = 'block';
+                letter.style.animation = 'fadeIn 0.7s ease';
+                photo.querySelector('img').style.transform = 'scale(1.05)';
+            } else {
+                letter.style.display = 'none';
+                photo.querySelector('img').style.transform = 'scale(1)';
+            }
+        });
+
+        const style = document.createElement('style');
+        style.innerHTML = `
+            @keyframes fadeIn {
+                from { opacity: 0; transform: translateY(20px); }
+                to { opacity: 1; transform: translateY(0); }
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+</section>
+
+  <!-- Photo Gallery Section -->
+<section class="projects-section" id="projects" style="background-color: #d7ccc8; padding: 4rem 0;">
+  <div class="container px-4 px-lg-5 text-center">
+    <h2 class="mb-5" style="color: #4e342e;">Our Memories</h2>
+
+    <div class="row gx-4 gy-4">
+      <!-- Foto 1 -->
+      <div class="col-md-4 col-sm-6">
+        <div class="card shadow-sm" style="border: 4px solid #efebe9; background-color: #efebe9;">
+          <img src="assets/img/dika.jpg" class="card-img-top" alt="Memory 1" style="height: 280px; object-fit: cover; cursor: pointer;" data-bs-toggle="modal" data-bs-target="#photo1">
+        </div>
+      </div>
+
+      <!-- Foto 2 -->
+      <div class="col-md-4 col-sm-6">
+        <div class="card shadow-sm" style="border: 4px solid #efebe9; background-color: #efebe9;">
+          <img src="assets/img/diraa.jpg" class="card-img-top" alt="Memory 2" style="height: 280px; object-fit: cover; cursor: pointer;" data-bs-toggle="modal" data-bs-target="#photo2">
+        </div>
+      </div>
+
+      <!-- Foto 3 -->
+      <div class="col-md-4 col-sm-6">
+        <div class="card shadow-sm" style="border: 4px solid #efebe9; background-color: #efebe9;">
+          <img src="assets/img/bee.jpeg" class="card-img-top" alt="Memory 3" style="height: 280px; object-fit: cover; cursor: pointer;" data-bs-toggle="modal" data-bs-target="#photo3">
+        </div>
+      </div>
+
+      <!-- Foto 4 -->
+      <div class="col-md-4 col-sm-6">
+        <div class="card shadow-sm" style="border: 4px solid #efebe9; background-color: #efebe9;">
+          <img src="assets/img/dika4.jpg" class="card-img-top" alt="Memory 4" style="height: 280px; object-fit: cover; cursor: pointer;" data-bs-toggle="modal" data-bs-target="#photo4">
+        </div>
+      </div>
+
+      <!-- Foto 5 -->
+      <div class="col-md-4 col-sm-6">
+        <div class="card shadow-sm" style="border: 4px solid #efebe9; background-color: #efebe9;">
+          <img src="assets/img/dikaa.jpeg" class="card-img-top" alt="Memory 5" style="height: 280px; object-fit: cover; cursor: pointer;" data-bs-toggle="modal" data-bs-target="#photo5">
+        </div>
+      </div>
+
+      <!-- Foto 6 -->
+      <div class="col-md-4 col-sm-6">
+        <div class="card shadow-sm" style="border: 4px solid #efebe9; background-color: #efebe9;">
+          <img src="assets/img/diraaa.jpeg" class="card-img-top" alt="Memory 6" style="height: 280px; object-fit: cover; cursor: pointer;" data-bs-toggle="modal" data-bs-target="#photo6">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Modals (Popup Deskripsi) -->
+<!-- Foto 1 Modal -->
+<div class="modal fade" id="photo1" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content" style="background-color: #efebe9; color: #3e2723;">
+      <img src="assets/img/dika.jpg" class="img-fluid rounded-top" alt="">
+      <div class="p-3">
+        <h5>your smile</h5>
+        <p>senyuman yang selalu menjadi alasan hari-hari terasa lebih hangat❤️</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Foto 2 Modal -->
+<div class="modal fade" id="photo2" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content" style="background-color: #efebe9; color: #3e2723;">
+      <img src="assets/img/diraa.jpg" class="img-fluid rounded-top" alt="">
+      <div class="p-3">
+        <h5>love</h5>
+        <p>Nggak perlu banyak kata, cukup terima kasih udah hadir di hidupku 💖</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Foto 3 Modal -->
+<div class="modal fade" id="photo3" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content" style="background-color: #efebe9; color: #3e2723;">
+      <img src="assets/img/bee.jpeg" class="img-fluid rounded-top" alt="">
+      <div class="p-3">
+        <h5>your day</h5>
+        <p>Hari ini bukan cuma ulang tahunmu, tapi juga hari spesial buat semua yang sayang kamu 🎂</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Foto 4 Modal -->
+<div class="modal fade" id="photo4" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content" style="background-color: #efebe9; color: #3e2723;">
+      <img src="assets/img/dika4.jpg" class="img-fluid rounded-top" alt="">
+      <div class="p-3">
+        <h5>dusk and my favorite person</h5>
+        <p>Senja selalu indah, tapi nggak seindah hari lahirmu hari ini 🌇</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Foto 5 Modal -->
+<div class="modal fade" id="photo5" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content" style="background-color: #efebe9; color: #3e2723;">
+      <img src="assets/img/dikaa.jpeg" class="img-fluid rounded-top" alt="">
+      <div class="p-3">
+        <h5>him with view</h5>
+        <p>pemandangannya indah tapi, ngga ada akunya</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Foto 6 Modal -->
+<div class="modal fade" id="photo6" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content" style="background-color: #efebe9; color: #3e2723;">
+      <img src="assets/img/diraaa.jpeg" class="img-fluid rounded-top" alt="">
+      <div class="p-3">
+        <h5>my bee</h5>
+        <p>Kalau aku bisa memilih, aku ingin setiap hariku selalu punya senyum ini❤️</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+<!-- Wish Cards Section (Horizontal Scroll, Cream Background) -->
+<section class="wish-section" id="wishes" style="background-color: #f5e6ca; padding: 5rem 0;">
+  <div class="container px-4 px-lg-5 text-center">
+    <h2 class="mb-5" style="color: #4e342e;">Birthday Wishes for You 💕</h2>
+
+    <div class="wish-scroll" style="
+      display: flex;
+      overflow-x: auto;
+      gap: 1.5rem;
+      scroll-snap-type: x mandatory;
+      padding-bottom: 1rem;
+      scrollbar-width: thin;
+      scrollbar-color: #6d4c41 #f5e6ca;
+    ">
+      <!-- Card 1 -->
+      <div class="card shadow-sm" style="
+        min-width: 280px;
+        flex: 0 0 auto;
+        background-color: #fff8e1;
+        border: 2px solid #d7ccc8;
+        border-radius: 16px;
+        color: #4e342e;
+        padding: 2rem;
+        scroll-snap-align: center;
+      ">
+        <i class="fas fa-heart fa-2x mb-3" style="color: #8d6e63;"></i>
+        <p>Semoga hari ini penuh kebahagiaan, cinta, dan hal-hal kecil yang bikin kamu bersyukur.</p>
+        <p>i'm so lucky to have you in my life💗</p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="card shadow-sm" style="
+        min-width: 280px;
+        flex: 0 0 auto;
+        background-color: #fff8e1;
+        border: 2px solid #d7ccc8;
+        border-radius: 16px;
+        color: #4e342e;
+        padding: 2rem;
+        scroll-snap-align: center;
+      ">
+        <i class="fas fa-gift fa-2x mb-3" style="color: #8d6e63;"></i>
+        <p>Semoga kamu selalu di beri kesehatann💗</p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="card shadow-sm" style="
+        min-width: 280px;
+        flex: 0 0 auto;
+        background-color: #fff8e1;
+        border: 2px solid #d7ccc8;
+        border-radius: 16px;
+        color: #4e342e;
+        padding: 2rem;
+        scroll-snap-align: center;
+      ">
+        <i class="fas fa-star fa-2x mb-3" style="color: #8d6e63;"></i>
+        <p>Semoga tahun ini di semua wisht list kamu tercapai satu persatu💗</p>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="card shadow-sm" style="
+        min-width: 280px;
+        flex: 0 0 auto;
+        background-color: #fff8e1;
+        border: 2px solid #d7ccc8;
+        border-radius: 16px;
+        color: #4e342e;
+        padding: 2rem;
+        scroll-snap-align: center;
+      ">
+        <i class="fas fa-moon fa-2x mb-3" style="color: #8d6e63;"></i>
+        <p>Semoga kamu selalu di kelilingi oleh orang-orang baik💗</p>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="card shadow-sm" style="
+        min-width: 280px;
+        flex: 0 0 auto;
+        background-color: #fff8e1;
+        border: 2px solid #d7ccc8;
+        border-radius: 16px;
+        color: #4e342e;
+        padding: 2rem;
+        scroll-snap-align: center;
+      ">
+        <i class="fas fa-sun fa-2x mb-3" style="color: #8d6e63;"></i>
+        <p>Semoga di umur yang makin bertambah ini kamu bisa menjadi pribadi yang lebih baik lagi💗</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- Footer -->
+<footer class="footer text-center" 
+        style="background-color: #f5e6ca; color: #4e342e; padding: 1.5rem 0; font-size: 0.9rem;">
+  <div class="container px-4 px-lg-5">
+    <p class="mb-0">Copyright &copy; with love❤️</p>
+  </div>
+</footer>
+
+<!-- Bootstrap core JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Core theme JS -->
+<script src="js/scripts.js"></script>
+
+<!-- SB Forms JS -->
+<script src="https://cdn.startbootstrap.com/sb-forms-latest.js"></script>
+
